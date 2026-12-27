@@ -1,0 +1,149 @@
+{
+  "phase": 2,
+  "checks": [
+    {
+      "name": "circuit_equals_engine",
+      "passed": true,
+      "measured": 5.551115123125783e-16,
+      "threshold": 1e-9,
+      "comparison": "<",
+      "detail": "Qiskit route-1 circuits reproduce the numpy engine's singlet probabilities",
+      "severity": "blocker"
+    },
+    {
+      "name": "V_convergence[haberkorn]",
+      "passed": true,
+      "measured": 0.00003696501598546287,
+      "threshold": 0.005,
+      "comparison": "<",
+      "detail": "|V_trotter - V_exact| at n_steps=256",
+      "severity": "blocker"
+    },
+    {
+      "name": "curve_convergence[haberkorn]",
+      "passed": true,
+      "measured": 0.00003171481047170577,
+      "threshold": 0.005,
+      "comparison": "<",
+      "detail": "max_theta |Phi_route - Phi_exact| at n_steps=256",
+      "severity": "blocker"
+    },
+    {
+      "name": "monotone_convergence[haberkorn]",
+      "passed": true,
+      "measured": 0.17910653478577993,
+      "threshold": 1.0,
+      "comparison": "<",
+      "detail": "curve error non-increasing over the three finest step counts (or already < 1e-3)",
+      "severity": "blocker"
+    },
+    {
+      "name": "V_convergence[quantum_jump]",
+      "passed": true,
+      "measured": 0.00004563567702037252,
+      "threshold": 0.005,
+      "comparison": "<",
+      "detail": "|V_trotter - V_exact| at n_steps=256",
+      "severity": "blocker"
+    },
+    {
+      "name": "curve_convergence[quantum_jump]",
+      "passed": true,
+      "measured": 0.000025155772266582943,
+      "threshold": 0.005,
+      "comparison": "<",
+      "detail": "max_theta |Phi_route - Phi_exact| at n_steps=256",
+      "severity": "blocker"
+    },
+    {
+      "name": "monotone_convergence[quantum_jump]",
+      "passed": true,
+      "measured": 0.22030366986597322,
+      "threshold": 1.0,
+      "comparison": "<",
+      "detail": "curve error non-increasing over the three finest step counts (or already < 1e-3)",
+      "severity": "blocker"
+    },
+    {
+      "name": "V_convergence[post_selection]",
+      "passed": true,
+      "measured": 0.00003713881795791574,
+      "threshold": 0.005,
+      "comparison": "<",
+      "detail": "|V_trotter - V_exact| at n_steps=256",
+      "severity": "blocker"
+    },
+    {
+      "name": "curve_convergence[post_selection]",
+      "passed": true,
+      "measured": 0.00003171665792056633,
+      "threshold": 0.005,
+      "comparison": "<",
+      "detail": "max_theta |Phi_route - Phi_exact| at n_steps=256",
+      "severity": "blocker"
+    },
+    {
+      "name": "monotone_convergence[post_selection]",
+      "passed": true,
+      "measured": 0.18112894564397986,
+      "threshold": 1.0,
+      "comparison": "<",
+      "detail": "curve error non-increasing over the three finest step counts (or already < 1e-3)",
+      "severity": "blocker"
+    },
+    {
+      "name": "shot_estimator_vs_ideal[haberkorn]",
+      "passed": true,
+      "measured": 0.00023797551167148434,
+      "threshold": 0.03,
+      "comparison": "<",
+      "detail": "largest budget: n_steps=32, shots=4000",
+      "severity": "warning"
+    },
+    {
+      "name": "shot_estimator_vs_ideal[quantum_jump]",
+      "passed": true,
+      "measured": 0.0026151989664817965,
+      "threshold": 0.03,
+      "comparison": "<",
+      "detail": "largest budget: n_steps=32, shots=4000",
+      "severity": "warning"
+    },
+    {
+      "name": "shot_estimator_vs_ideal[post_selection]",
+      "passed": true,
+      "measured": 0.00041850824655341456,
+      "threshold": 0.03,
+      "comparison": "<",
+      "detail": "largest budget: n_steps=32, shots=4000",
+      "severity": "warning"
+    },
+    {
+      "name": "route1_bias_documented[k_S!=k_T]",
+      "passed": true,
+      "measured": 0.012979375614208435,
+      "threshold": 0.005,
+      "comparison": "<",
+      "detail": "route 1 is a model approximation when k_S != k_T; bias recorded, not hidden",
+      "severity": "warning"
+    },
+    {
+      "name": "unbiased_unequal_rates[quantum_jump]",
+      "passed": true,
+      "measured": 0.0007844556149441857,
+      "threshold": 0.005,
+      "comparison": "<",
+      "detail": "routes 2/3 must converge for k_S != k_T",
+      "severity": "blocker"
+    },
+    {
+      "name": "unbiased_unequal_rates[post_selection]",
+      "passed": true,
+      "measured": 0.0024211871515150973,
+      "threshold": 0.005,
+      "comparison": "<",
+      "detail": "routes 2/3 must converge for k_S != k_T",
+      "severity": "blocker"
+    }
+  ]
+}

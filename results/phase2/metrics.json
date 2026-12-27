@@ -1,0 +1,7 @@
+{
+  "V_exact": 0.06910178874030477,
+  "V_err_finest[haberkorn]": 3.696501598546287e-05,
+  "V_err_finest[quantum_jump]": 4.563567702037252e-05,
+  "V_err_finest[post_selection]": 3.713881795791574e-05,
+  "route1_bias_unequal_rates": 0.012979375614208435
+}

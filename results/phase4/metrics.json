@@ -1,0 +1,359 @@
+{
+  "V_exact": 0.06910178874030477,
+  "rows": [
+    {
+      "device": "Sherbrooke",
+      "route": "haberkorn",
+      "n_steps": 16,
+      "mitigation": "raw",
+      "V": 0.05191543097505414,
+      "ci_lo": 0.04740713917447116,
+      "ci_hi": 0.05991855715458225,
+      "V_ideal": 0.07354138569497864,
+      "V_exact": 0.06910178874030477,
+      "two_qubit_gates": 66880,
+      "shots": 5472000
+    },
+    {
+      "device": "Sherbrooke",
+      "route": "haberkorn",
+      "n_steps": 16,
+      "mitigation": "ZNE",
+      "V": 0.05769736969251387,
+      "ci_lo": 0.052678189612755194,
+      "ci_hi": 0.06689824082303711,
+      "V_ideal": 0.07354138569497864,
+      "V_exact": 0.06910178874030477,
+      "two_qubit_gates": 594624,
+      "shots": 16416000
+    },
+    {
+      "device": "Sherbrooke",
+      "route": "haberkorn",
+      "n_steps": 4,
+      "mitigation": "raw (PEC depth)",
+      "V": 0.031757881122631,
+      "ci_lo": 0.030147170887173093,
+      "ci_hi": 0.03371477467926961,
+      "V_ideal": 0.041050077993425395,
+      "V_exact": 0.06910178874030477,
+      "two_qubit_gates": 9880.0,
+      "shots": 30400000.0
+    },
+    {
+      "device": "Sherbrooke",
+      "route": "haberkorn",
+      "n_steps": 4,
+      "mitigation": "PEC",
+      "V": 0.040590717726465435,
+      "ci_lo": 0.04292507094851245,
+      "ci_hi": 0.06476842595885236,
+      "V_ideal": 0.041050077993425395,
+      "V_exact": 0.06910178874030477,
+      "two_qubit_gates": 5068440,
+      "shots": 60800000
+    },
+    {
+      "device": "Sherbrooke",
+      "route": "quantum_jump",
+      "n_steps": 16,
+      "mitigation": "raw",
+      "V": 0.06807464919153787,
+      "ci_lo": 0.06246839184010793,
+      "ci_hi": 0.07883134261736544,
+      "V_ideal": 0.0708784919054968,
+      "V_exact": 0.06910178874030477,
+      "two_qubit_gates": 37544,
+      "shots": 608000
+    },
+    {
+      "device": "Sherbrooke",
+      "route": "quantum_jump",
+      "n_steps": 16,
+      "mitigation": "ZNE",
+      "V": 0.04152844631508936,
+      "ci_lo": 0.03339992393150167,
+      "ci_hi": 0.054299304597408185,
+      "V_ideal": 0.0708784919054968,
+      "V_exact": 0.06910178874030477,
+      "two_qubit_gates": 205656,
+      "shots": 1824000
+    },
+    {
+      "device": "Sherbrooke",
+      "route": "quantum_jump",
+      "n_steps": 4,
+      "mitigation": "raw (PEC depth)",
+      "V": 0.013397816051240014,
+      "ci_lo": 0.011395349558742912,
+      "ci_hi": 0.016947407505000234,
+      "V_ideal": 0.042005387800367305,
+      "V_exact": 0.06910178874030477,
+      "two_qubit_gates": 15200.0,
+      "shots": 6080000.0
+    },
+    {
+      "device": "Sherbrooke",
+      "route": "quantum_jump",
+      "n_steps": 4,
+      "mitigation": "PEC",
+      "V": 0.2985524941297381,
+      "ci_lo": 0.2985524941297381,
+      "ci_hi": 0.2985524941297381,
+      "V_ideal": 0.042005387800367305,
+      "V_exact": 0.06910178874030477,
+      "two_qubit_gates": 7797600,
+      "shots": 12160000
+    },
+    {
+      "device": "Sherbrooke",
+      "route": "post_selection",
+      "n_steps": 16,
+      "mitigation": "raw",
+      "V": 0.0445483561609012,
+      "ci_lo": 0.043151281841335425,
+      "ci_hi": 0.05402991033786703,
+      "V_ideal": 0.07413092785643936,
+      "V_exact": 0.06910178874030477,
+      "two_qubit_gates": 74176,
+      "shots": 5472000
+    },
+    {
+      "device": "Sherbrooke",
+      "route": "post_selection",
+      "n_steps": 16,
+      "mitigation": "ZNE",
+      "V": 0.04702990112522216,
+      "ci_lo": 0.04515479932064143,
+      "ci_hi": 0.05885553582405502,
+      "V_ideal": 0.07413092785643936,
+      "V_exact": 0.06910178874030477,
+      "two_qubit_gates": 660288,
+      "shots": 16416000
+    },
+    {
+      "device": "Sherbrooke",
+      "route": "post_selection",
+      "n_steps": 4,
+      "mitigation": "raw (PEC depth)",
+      "V": 0.0290428156991248,
+      "ci_lo": 0.0282934861742897,
+      "ci_hi": 0.03162302308636712,
+      "V_ideal": 0.04167149124095625,
+      "V_exact": 0.06910178874030477,
+      "two_qubit_gates": 15048.0,
+      "shots": 30400000.0
+    },
+    {
+      "device": "Sherbrooke",
+      "route": "post_selection",
+      "n_steps": 4,
+      "mitigation": "PEC",
+      "V": 0.05237078811402221,
+      "ci_lo": 0.06843899422114984,
+      "ci_hi": 0.18989341889716446,
+      "V_ideal": 0.04167149124095625,
+      "V_exact": 0.06910178874030477,
+      "two_qubit_gates": 7719624,
+      "shots": 60800000
+    },
+    {
+      "device": "Torino",
+      "route": "haberkorn",
+      "n_steps": 16,
+      "mitigation": "raw",
+      "V": 0.05938038592400096,
+      "ci_lo": 0.05709923586446952,
+      "ci_hi": 0.06898804768518035,
+      "V_ideal": 0.07354138569497864,
+      "V_exact": 0.06910178874030477,
+      "two_qubit_gates": 66880,
+      "shots": 5472000
+    },
+    {
+      "device": "Torino",
+      "route": "haberkorn",
+      "n_steps": 16,
+      "mitigation": "ZNE",
+      "V": 0.0653781074107652,
+      "ci_lo": 0.06296681801281397,
+      "ci_hi": 0.07780036685787366,
+      "V_ideal": 0.07354138569497864,
+      "V_exact": 0.06910178874030477,
+      "two_qubit_gates": 594624,
+      "shots": 16416000
+    },
+    {
+      "device": "Torino",
+      "route": "haberkorn",
+      "n_steps": 4,
+      "mitigation": "raw (PEC depth)",
+      "V": 0.03632593582705894,
+      "ci_lo": 0.03502303746875181,
+      "ci_hi": 0.038772795482146225,
+      "V_ideal": 0.041050077993425395,
+      "V_exact": 0.06910178874030477,
+      "two_qubit_gates": 9728.0,
+      "shots": 30400000.0
+    },
+    {
+      "device": "Torino",
+      "route": "haberkorn",
+      "n_steps": 4,
+      "mitigation": "PEC",
+      "V": 0.03996930095963299,
+      "ci_lo": 0.03720063966781738,
+      "ci_hi": 0.05338574638267495,
+      "V_ideal": 0.041050077993425395,
+      "V_exact": 0.06910178874030477,
+      "two_qubit_gates": 4990464,
+      "shots": 60800000
+    },
+    {
+      "device": "Torino",
+      "route": "quantum_jump",
+      "n_steps": 16,
+      "mitigation": "raw",
+      "V": 0.02573937798905154,
+      "ci_lo": 0.02216114901392151,
+      "ci_hi": 0.03739548810512588,
+      "V_ideal": 0.0708784919054968,
+      "V_exact": 0.06910178874030477,
+      "two_qubit_gates": 37544,
+      "shots": 608000
+    },
+    {
+      "device": "Torino",
+      "route": "quantum_jump",
+      "n_steps": 16,
+      "mitigation": "ZNE",
+      "V": 0.028351420981695706,
+      "ci_lo": 0.023810551917598073,
+      "ci_hi": 0.04166638810997392,
+      "V_ideal": 0.0708784919054968,
+      "V_exact": 0.06910178874030477,
+      "two_qubit_gates": 205656,
+      "shots": 1824000
+    },
+    {
+      "device": "Torino",
+      "route": "quantum_jump",
+      "n_steps": 4,
+      "mitigation": "raw (PEC depth)",
+      "V": 0.01984035160072589,
+      "ci_lo": 0.018657797580746417,
+      "ci_hi": 0.022972050737859823,
+      "V_ideal": 0.042005387800367305,
+      "V_exact": 0.06910178874030477,
+      "two_qubit_gates": 17480.0,
+      "shots": 6080000.0
+    },
+    {
+      "device": "Torino",
+      "route": "quantum_jump",
+      "n_steps": 4,
+      "mitigation": "PEC",
+      "V": 0.19166070849648456,
+      "ci_lo": 0.19166070849648456,
+      "ci_hi": 0.19166070849648456,
+      "V_ideal": 0.042005387800367305,
+      "V_exact": 0.06910178874030477,
+      "two_qubit_gates": 8967240,
+      "shots": 12160000
+    },
+    {
+      "device": "Torino",
+      "route": "post_selection",
+      "n_steps": 16,
+      "mitigation": "raw",
+      "V": 0.057119823253623886,
+      "ci_lo": 0.05436915435855069,
+      "ci_hi": 0.06779735777704479,
+      "V_ideal": 0.07413092785643936,
+      "V_exact": 0.06910178874030477,
+      "two_qubit_gates": 74176,
+      "shots": 5472000
+    },
+    {
+      "device": "Torino",
+      "route": "post_selection",
+      "n_steps": 16,
+      "mitigation": "ZNE",
+      "V": 0.057145650890961124,
+      "ci_lo": 0.05722537251951813,
+      "ci_hi": 0.07073481650536657,
+      "V_ideal": 0.07413092785643936,
+      "V_exact": 0.06910178874030477,
+      "two_qubit_gates": 660288,
+      "shots": 16416000
+    },
+    {
+      "device": "Torino",
+      "route": "post_selection",
+      "n_steps": 4,
+      "mitigation": "raw (PEC depth)",
+      "V": 0.03805592711546351,
+      "ci_lo": 0.036358471682292476,
+      "ci_hi": 0.04078130865966621,
+      "V_ideal": 0.04167149124095625,
+      "V_exact": 0.06910178874030477,
+      "two_qubit_gates": 13376.0,
+      "shots": 30400000.0
+    },
+    {
+      "device": "Torino",
+      "route": "post_selection",
+      "n_steps": 4,
+      "mitigation": "PEC",
+      "V": 0.046263379908277176,
+      "ci_lo": 0.03895836070812943,
+      "ci_hi": 0.05975729474061546,
+      "V_ideal": 0.04167149124095625,
+      "V_exact": 0.06910178874030477,
+      "two_qubit_gates": 6861888,
+      "shots": 60800000
+    }
+  ],
+  "pec_overhead_at_benchmark_depth": {
+    "Sherbrooke": {
+      "haberkorn": {
+        "n_two_qubit_max": 194,
+        "gamma": 1.0137017280514118,
+        "gamma_N": 14.014456048288036,
+        "shots_for_unit_variance": 196.40497832939712
+      },
+      "quantum_jump": {
+        "n_two_qubit_max": 782,
+        "gamma": 1.0119972519247984,
+        "gamma_N": 11226.349196930087,
+        "shots_for_unit_variance": 126030916.29141282
+      },
+      "post_selection": {
+        "n_two_qubit_max": 238,
+        "gamma": 1.0152685522893914,
+        "gamma_N": 36.8351416665081,
+        "shots_for_unit_variance": 1356.8276615917212
+      }
+    },
+    "Torino": {
+      "haberkorn": {
+        "n_two_qubit_max": 194,
+        "gamma": 1.0085153556946678,
+        "gamma_N": 5.180932638507624,
+        "shots_for_unit_variance": 26.84206300475357
+      },
+      "quantum_jump": {
+        "n_two_qubit_max": 890,
+        "gamma": 1.0082740837626742,
+        "gamma_N": 1530.9391556529563,
+        "shots_for_unit_variance": 2343774.698311387
+      },
+      "post_selection": {
+        "n_two_qubit_max": 206,
+        "gamma": 1.0085167058381073,
+        "gamma_N": 5.737436581022426,
+        "shots_for_unit_variance": 32.91817852125431
+      }
+    }
+  }
+}

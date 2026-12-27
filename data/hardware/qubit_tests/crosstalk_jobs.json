@@ -1,0 +1,158 @@
+{
+  "backend": "ibm_fez",
+  "job_id": "dbevqlgm94ac738sk5tg",
+  "shots": 2000,
+  "meta": [
+    {
+      "N": 0,
+      "mode": "drive",
+      "basis": "Z"
+    },
+    {
+      "N": 0,
+      "mode": "drive",
+      "basis": "X"
+    },
+    {
+      "N": 0,
+      "mode": "drive",
+      "basis": "Y"
+    },
+    {
+      "N": 0,
+      "mode": "idle",
+      "basis": "Z"
+    },
+    {
+      "N": 0,
+      "mode": "idle",
+      "basis": "X"
+    },
+    {
+      "N": 0,
+      "mode": "idle",
+      "basis": "Y"
+    },
+    {
+      "N": 64,
+      "mode": "drive",
+      "basis": "Z"
+    },
+    {
+      "N": 64,
+      "mode": "drive",
+      "basis": "X"
+    },
+    {
+      "N": 64,
+      "mode": "drive",
+      "basis": "Y"
+    },
+    {
+      "N": 64,
+      "mode": "idle",
+      "basis": "Z"
+    },
+    {
+      "N": 64,
+      "mode": "idle",
+      "basis": "X"
+    },
+    {
+      "N": 64,
+      "mode": "idle",
+      "basis": "Y"
+    },
+    {
+      "N": 128,
+      "mode": "drive",
+      "basis": "Z"
+    },
+    {
+      "N": 128,
+      "mode": "drive",
+      "basis": "X"
+    },
+    {
+      "N": 128,
+      "mode": "drive",
+      "basis": "Y"
+    },
+    {
+      "N": 128,
+      "mode": "idle",
+      "basis": "Z"
+    },
+    {
+      "N": 128,
+      "mode": "idle",
+      "basis": "X"
+    },
+    {
+      "N": 128,
+      "mode": "idle",
+      "basis": "Y"
+    },
+    {
+      "N": 256,
+      "mode": "drive",
+      "basis": "Z"
+    },
+    {
+      "N": 256,
+      "mode": "drive",
+      "basis": "X"
+    },
+    {
+      "N": 256,
+      "mode": "drive",
+      "basis": "Y"
+    },
+    {
+      "N": 256,
+      "mode": "idle",
+      "basis": "Z"
+    },
+    {
+      "N": 256,
+      "mode": "idle",
+      "basis": "X"
+    },
+    {
+      "N": 256,
+      "mode": "idle",
+      "basis": "Y"
+    },
+    {
+      "N": 512,
+      "mode": "drive",
+      "basis": "Z"
+    },
+    {
+      "N": 512,
+      "mode": "drive",
+      "basis": "X"
+    },
+    {
+      "N": 512,
+      "mode": "drive",
+      "basis": "Y"
+    },
+    {
+      "N": 512,
+      "mode": "idle",
+      "basis": "Z"
+    },
+    {
+      "N": 512,
+      "mode": "idle",
+      "basis": "X"
+    },
+    {
+      "N": 512,
+      "mode": "idle",
+      "basis": "Y"
+    }
+  ],
+  "sx_ns": 24.0
+}

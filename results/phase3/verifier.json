@@ -1,0 +1,185 @@
+{
+  "phase": 3,
+  "checks": [
+    {
+      "name": "noiseless_pipeline_reproduces_exact[range/depolarizing]",
+      "passed": true,
+      "measured": 0.0009922036823504787,
+      "threshold": 0.005,
+      "comparison": "<",
+      "detail": "V at p = 0 from the noisy-simulator pipeline vs the exact solver",
+      "severity": "warning"
+    },
+    {
+      "name": "V_survives_where_fidelity_halved[range/depolarizing]",
+      "passed": true,
+      "measured": 0.785267525513949,
+      "threshold": 0.5,
+      "comparison": ">=",
+      "detail": "V/V0 = 0.785 at p_half(F_final) = 0.000553 (F_mean there 0.708)",
+      "severity": "warning"
+    },
+    {
+      "name": "detection_threshold[range/depolarizing]",
+      "passed": true,
+      "measured": null,
+      "threshold": null,
+      "comparison": "<",
+      "detail": "1000 shots/circuit: sigma=0.0049, V < 3 sigma from p = 0.01; 10000 shots/circuit: sigma=0.0016, V < 3 sigma from p = inf",
+      "severity": "warning"
+    },
+    {
+      "name": "rejected_hypothesis_slope_ratio[range/depolarizing]",
+      "passed": false,
+      "measured": 0.31421672007078016,
+      "threshold": 2.0,
+      "comparison": ">=",
+      "detail": "original hypothesis (V decays faster than fidelity), rejected: s_V=389, s_F_final=1.24e+03, s_F_mean=604; p_half(V)=0.0019, p_half(F_final)=0.000553, p_half(F_mean)=0.00141",
+      "severity": "warning"
+    },
+    {
+      "name": "monotone_decay[range/depolarizing]",
+      "passed": true,
+      "measured": null,
+      "threshold": null,
+      "comparison": "<",
+      "detail": "V should not rise with noise while above 20 % of its clean value",
+      "severity": "warning"
+    },
+    {
+      "name": "noiseless_pipeline_reproduces_exact[fit/depolarizing]",
+      "passed": true,
+      "measured": 0.001000948740662616,
+      "threshold": 0.005,
+      "comparison": "<",
+      "detail": "V_fit at p = 0 from the noisy-simulator pipeline vs the exact solver",
+      "severity": "blocker"
+    },
+    {
+      "name": "V_survives_where_fidelity_halved[fit/depolarizing]",
+      "passed": true,
+      "measured": 0.7822158388989187,
+      "threshold": 0.5,
+      "comparison": ">=",
+      "detail": "V_fit/V_fit0 = 0.782 at p_half(F_final) = 0.000553 (F_mean there 0.708)",
+      "severity": "blocker"
+    },
+    {
+      "name": "detection_threshold[fit/depolarizing]",
+      "passed": true,
+      "measured": null,
+      "threshold": null,
+      "comparison": "<",
+      "detail": "1000 shots/circuit: sigma=0.0030, V < 3 sigma from p = 0.01; 10000 shots/circuit: sigma=0.0009, V < 3 sigma from p = inf",
+      "severity": "warning"
+    },
+    {
+      "name": "rejected_hypothesis_slope_ratio[fit/depolarizing]",
+      "passed": false,
+      "measured": 0.3184624593809599,
+      "threshold": 2.0,
+      "comparison": ">=",
+      "detail": "original hypothesis (V decays faster than fidelity), rejected: s_V_fit=394, s_F_final=1.24e+03, s_F_mean=604; p_half(V_fit)=0.00176, p_half(F_final)=0.000553, p_half(F_mean)=0.00141",
+      "severity": "warning"
+    },
+    {
+      "name": "monotone_decay[fit/depolarizing]",
+      "passed": true,
+      "measured": null,
+      "threshold": null,
+      "comparison": "<",
+      "detail": "V_fit should not rise with noise while above 20 % of its clean value",
+      "severity": "warning"
+    },
+    {
+      "name": "noiseless_pipeline_reproduces_exact[range/dephasing]",
+      "passed": true,
+      "measured": 0.0009922036823504787,
+      "threshold": 0.005,
+      "comparison": "<",
+      "detail": "V at p = 0 from the noisy-simulator pipeline vs the exact solver",
+      "severity": "warning"
+    },
+    {
+      "name": "V_survives_where_fidelity_halved[range/dephasing]",
+      "passed": true,
+      "measured": 0.809514838626421,
+      "threshold": 0.5,
+      "comparison": ">=",
+      "detail": "V/V0 = 0.810 at p_half(F_final) = 0.00125 (F_mean there 0.712)",
+      "severity": "warning"
+    },
+    {
+      "name": "detection_threshold[range/dephasing]",
+      "passed": true,
+      "measured": null,
+      "threshold": null,
+      "comparison": "<",
+      "detail": "1000 shots/circuit: sigma=0.0049, V < 3 sigma from p = inf; 10000 shots/circuit: sigma=0.0016, V < 3 sigma from p = inf",
+      "severity": "warning"
+    },
+    {
+      "name": "rejected_hypothesis_slope_ratio[range/dephasing]",
+      "passed": false,
+      "measured": 0.27364342209174036,
+      "threshold": 2.0,
+      "comparison": ">=",
+      "detail": "original hypothesis (V decays faster than fidelity), rejected: s_V=157, s_F_final=575, s_F_mean=283; p_half(V)=0.00471, p_half(F_final)=0.00125, p_half(F_mean)=0.00306",
+      "severity": "warning"
+    },
+    {
+      "name": "monotone_decay[range/dephasing]",
+      "passed": true,
+      "measured": null,
+      "threshold": null,
+      "comparison": "<",
+      "detail": "V should not rise with noise while above 20 % of its clean value",
+      "severity": "warning"
+    },
+    {
+      "name": "noiseless_pipeline_reproduces_exact[fit/dephasing]",
+      "passed": true,
+      "measured": 0.001000948740662616,
+      "threshold": 0.005,
+      "comparison": "<",
+      "detail": "V_fit at p = 0 from the noisy-simulator pipeline vs the exact solver",
+      "severity": "blocker"
+    },
+    {
+      "name": "V_survives_where_fidelity_halved[fit/dephasing]",
+      "passed": true,
+      "measured": 0.8073269967008356,
+      "threshold": 0.5,
+      "comparison": ">=",
+      "detail": "V_fit/V_fit0 = 0.807 at p_half(F_final) = 0.00125 (F_mean there 0.712)",
+      "severity": "blocker"
+    },
+    {
+      "name": "detection_threshold[fit/dephasing]",
+      "passed": true,
+      "measured": null,
+      "threshold": null,
+      "comparison": "<",
+      "detail": "1000 shots/circuit: sigma=0.0030, V < 3 sigma from p = inf; 10000 shots/circuit: sigma=0.0009, V < 3 sigma from p = inf",
+      "severity": "warning"
+    },
+    {
+      "name": "rejected_hypothesis_slope_ratio[fit/dephasing]",
+      "passed": false,
+      "measured": 0.2757741443648273,
+      "threshold": 2.0,
+      "comparison": ">=",
+      "detail": "original hypothesis (V decays faster than fidelity), rejected: s_V_fit=159, s_F_final=575, s_F_mean=283; p_half(V_fit)=0.00441, p_half(F_final)=0.00125, p_half(F_mean)=0.00306",
+      "severity": "warning"
+    },
+    {
+      "name": "monotone_decay[fit/dephasing]",
+      "passed": true,
+      "measured": null,
+      "threshold": null,
+      "comparison": "<",
+      "detail": "V_fit should not rise with noise while above 20 % of its clean value",
+      "severity": "warning"
+    }
+  ]
+}

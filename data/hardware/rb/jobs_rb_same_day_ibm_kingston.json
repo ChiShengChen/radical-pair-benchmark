@@ -1,0 +1,1025 @@
+{
+  "plan": {
+    "tier": "rb_same_day",
+    "backend": "ibm_kingston",
+    "qubits_1q": [
+      67,
+      68,
+      57,
+      66,
+      59
+    ],
+    "edges": [
+      [
+        57,
+        67
+      ],
+      [
+        66,
+        67
+      ],
+      [
+        67,
+        68
+      ]
+    ],
+    "lengths_1q": [
+      1,
+      8,
+      32,
+      96,
+      192
+    ],
+    "lengths_2q": [
+      1,
+      4,
+      12,
+      32,
+      64
+    ],
+    "seeds_1q": 3,
+    "seeds_2q": 4,
+    "shots": 500,
+    "compared_runs": [
+      "ibm_kingston__route1_r3layout",
+      "ibm_kingston__route1_idle",
+      "ibm_kingston__route3_raw",
+      "ibm_kingston__route3_rerun",
+      "ibm_kingston__route1_idle_dd",
+      "ibm_kingston__route3_dd",
+      "ibm_kingston__route3_dd_8",
+      "ibm_kingston__route3_dd_8_r2",
+      "ibm_kingston__route3_dd_8_r3"
+    ]
+  },
+  "tags": [
+    {
+      "kind": "1q",
+      "length": 1,
+      "seed": 0,
+      "qubits": [
+        67,
+        68,
+        57,
+        66,
+        59
+      ],
+      "cz": 0,
+      "index_in_job": 0,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "1q",
+      "length": 8,
+      "seed": 0,
+      "qubits": [
+        67,
+        68,
+        57,
+        66,
+        59
+      ],
+      "cz": 0,
+      "index_in_job": 1,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "1q",
+      "length": 32,
+      "seed": 0,
+      "qubits": [
+        67,
+        68,
+        57,
+        66,
+        59
+      ],
+      "cz": 0,
+      "index_in_job": 2,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "1q",
+      "length": 96,
+      "seed": 0,
+      "qubits": [
+        67,
+        68,
+        57,
+        66,
+        59
+      ],
+      "cz": 0,
+      "index_in_job": 3,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "1q",
+      "length": 192,
+      "seed": 0,
+      "qubits": [
+        67,
+        68,
+        57,
+        66,
+        59
+      ],
+      "cz": 0,
+      "index_in_job": 4,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "1q",
+      "length": 1,
+      "seed": 1,
+      "qubits": [
+        67,
+        68,
+        57,
+        66,
+        59
+      ],
+      "cz": 0,
+      "index_in_job": 5,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "1q",
+      "length": 8,
+      "seed": 1,
+      "qubits": [
+        67,
+        68,
+        57,
+        66,
+        59
+      ],
+      "cz": 0,
+      "index_in_job": 6,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "1q",
+      "length": 32,
+      "seed": 1,
+      "qubits": [
+        67,
+        68,
+        57,
+        66,
+        59
+      ],
+      "cz": 0,
+      "index_in_job": 7,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "1q",
+      "length": 96,
+      "seed": 1,
+      "qubits": [
+        67,
+        68,
+        57,
+        66,
+        59
+      ],
+      "cz": 0,
+      "index_in_job": 8,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "1q",
+      "length": 192,
+      "seed": 1,
+      "qubits": [
+        67,
+        68,
+        57,
+        66,
+        59
+      ],
+      "cz": 0,
+      "index_in_job": 9,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "1q",
+      "length": 1,
+      "seed": 2,
+      "qubits": [
+        67,
+        68,
+        57,
+        66,
+        59
+      ],
+      "cz": 0,
+      "index_in_job": 10,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "1q",
+      "length": 8,
+      "seed": 2,
+      "qubits": [
+        67,
+        68,
+        57,
+        66,
+        59
+      ],
+      "cz": 0,
+      "index_in_job": 11,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "1q",
+      "length": 32,
+      "seed": 2,
+      "qubits": [
+        67,
+        68,
+        57,
+        66,
+        59
+      ],
+      "cz": 0,
+      "index_in_job": 12,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "1q",
+      "length": 96,
+      "seed": 2,
+      "qubits": [
+        67,
+        68,
+        57,
+        66,
+        59
+      ],
+      "cz": 0,
+      "index_in_job": 13,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "1q",
+      "length": 192,
+      "seed": 2,
+      "qubits": [
+        67,
+        68,
+        57,
+        66,
+        59
+      ],
+      "cz": 0,
+      "index_in_job": 14,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 1,
+      "seed": 0,
+      "qubits": [
+        57,
+        67
+      ],
+      "cz": 2,
+      "index_in_job": 15,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 4,
+      "seed": 0,
+      "qubits": [
+        57,
+        67
+      ],
+      "cz": 6,
+      "index_in_job": 16,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 12,
+      "seed": 0,
+      "qubits": [
+        57,
+        67
+      ],
+      "cz": 19,
+      "index_in_job": 17,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 32,
+      "seed": 0,
+      "qubits": [
+        57,
+        67
+      ],
+      "cz": 46,
+      "index_in_job": 18,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 64,
+      "seed": 0,
+      "qubits": [
+        57,
+        67
+      ],
+      "cz": 96,
+      "index_in_job": 19,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 1,
+      "seed": 1,
+      "qubits": [
+        57,
+        67
+      ],
+      "cz": 2,
+      "index_in_job": 20,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 4,
+      "seed": 1,
+      "qubits": [
+        57,
+        67
+      ],
+      "cz": 8,
+      "index_in_job": 21,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 12,
+      "seed": 1,
+      "qubits": [
+        57,
+        67
+      ],
+      "cz": 21,
+      "index_in_job": 22,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 32,
+      "seed": 1,
+      "qubits": [
+        57,
+        67
+      ],
+      "cz": 55,
+      "index_in_job": 23,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 64,
+      "seed": 1,
+      "qubits": [
+        57,
+        67
+      ],
+      "cz": 95,
+      "index_in_job": 24,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 1,
+      "seed": 2,
+      "qubits": [
+        57,
+        67
+      ],
+      "cz": 2,
+      "index_in_job": 25,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 4,
+      "seed": 2,
+      "qubits": [
+        57,
+        67
+      ],
+      "cz": 5,
+      "index_in_job": 26,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 12,
+      "seed": 2,
+      "qubits": [
+        57,
+        67
+      ],
+      "cz": 20,
+      "index_in_job": 27,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 32,
+      "seed": 2,
+      "qubits": [
+        57,
+        67
+      ],
+      "cz": 51,
+      "index_in_job": 28,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 64,
+      "seed": 2,
+      "qubits": [
+        57,
+        67
+      ],
+      "cz": 101,
+      "index_in_job": 29,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 1,
+      "seed": 3,
+      "qubits": [
+        57,
+        67
+      ],
+      "cz": 4,
+      "index_in_job": 30,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 4,
+      "seed": 3,
+      "qubits": [
+        57,
+        67
+      ],
+      "cz": 9,
+      "index_in_job": 31,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 12,
+      "seed": 3,
+      "qubits": [
+        57,
+        67
+      ],
+      "cz": 18,
+      "index_in_job": 32,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 32,
+      "seed": 3,
+      "qubits": [
+        57,
+        67
+      ],
+      "cz": 45,
+      "index_in_job": 33,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 64,
+      "seed": 3,
+      "qubits": [
+        57,
+        67
+      ],
+      "cz": 101,
+      "index_in_job": 34,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 1,
+      "seed": 0,
+      "qubits": [
+        66,
+        67
+      ],
+      "cz": 4,
+      "index_in_job": 35,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 4,
+      "seed": 0,
+      "qubits": [
+        66,
+        67
+      ],
+      "cz": 8,
+      "index_in_job": 36,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 12,
+      "seed": 0,
+      "qubits": [
+        66,
+        67
+      ],
+      "cz": 20,
+      "index_in_job": 37,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 32,
+      "seed": 0,
+      "qubits": [
+        66,
+        67
+      ],
+      "cz": 55,
+      "index_in_job": 38,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 64,
+      "seed": 0,
+      "qubits": [
+        66,
+        67
+      ],
+      "cz": 88,
+      "index_in_job": 39,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 1,
+      "seed": 1,
+      "qubits": [
+        66,
+        67
+      ],
+      "cz": 2,
+      "index_in_job": 40,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 4,
+      "seed": 1,
+      "qubits": [
+        66,
+        67
+      ],
+      "cz": 9,
+      "index_in_job": 41,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 12,
+      "seed": 1,
+      "qubits": [
+        66,
+        67
+      ],
+      "cz": 24,
+      "index_in_job": 42,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 32,
+      "seed": 1,
+      "qubits": [
+        66,
+        67
+      ],
+      "cz": 46,
+      "index_in_job": 43,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 64,
+      "seed": 1,
+      "qubits": [
+        66,
+        67
+      ],
+      "cz": 105,
+      "index_in_job": 44,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 1,
+      "seed": 2,
+      "qubits": [
+        66,
+        67
+      ],
+      "cz": 4,
+      "index_in_job": 45,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 4,
+      "seed": 2,
+      "qubits": [
+        66,
+        67
+      ],
+      "cz": 7,
+      "index_in_job": 46,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 12,
+      "seed": 2,
+      "qubits": [
+        66,
+        67
+      ],
+      "cz": 21,
+      "index_in_job": 47,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 32,
+      "seed": 2,
+      "qubits": [
+        66,
+        67
+      ],
+      "cz": 50,
+      "index_in_job": 48,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 64,
+      "seed": 2,
+      "qubits": [
+        66,
+        67
+      ],
+      "cz": 95,
+      "index_in_job": 49,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 1,
+      "seed": 3,
+      "qubits": [
+        66,
+        67
+      ],
+      "cz": 4,
+      "index_in_job": 50,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 4,
+      "seed": 3,
+      "qubits": [
+        66,
+        67
+      ],
+      "cz": 8,
+      "index_in_job": 51,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 12,
+      "seed": 3,
+      "qubits": [
+        66,
+        67
+      ],
+      "cz": 17,
+      "index_in_job": 52,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 32,
+      "seed": 3,
+      "qubits": [
+        66,
+        67
+      ],
+      "cz": 43,
+      "index_in_job": 53,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 64,
+      "seed": 3,
+      "qubits": [
+        66,
+        67
+      ],
+      "cz": 97,
+      "index_in_job": 54,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 1,
+      "seed": 0,
+      "qubits": [
+        67,
+        68
+      ],
+      "cz": 2,
+      "index_in_job": 55,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 4,
+      "seed": 0,
+      "qubits": [
+        67,
+        68
+      ],
+      "cz": 7,
+      "index_in_job": 56,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 12,
+      "seed": 0,
+      "qubits": [
+        67,
+        68
+      ],
+      "cz": 22,
+      "index_in_job": 57,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 32,
+      "seed": 0,
+      "qubits": [
+        67,
+        68
+      ],
+      "cz": 54,
+      "index_in_job": 58,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 64,
+      "seed": 0,
+      "qubits": [
+        67,
+        68
+      ],
+      "cz": 92,
+      "index_in_job": 59,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 1,
+      "seed": 1,
+      "qubits": [
+        67,
+        68
+      ],
+      "cz": 4,
+      "index_in_job": 60,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 4,
+      "seed": 1,
+      "qubits": [
+        67,
+        68
+      ],
+      "cz": 5,
+      "index_in_job": 61,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 12,
+      "seed": 1,
+      "qubits": [
+        67,
+        68
+      ],
+      "cz": 22,
+      "index_in_job": 62,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 32,
+      "seed": 1,
+      "qubits": [
+        67,
+        68
+      ],
+      "cz": 51,
+      "index_in_job": 63,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 64,
+      "seed": 1,
+      "qubits": [
+        67,
+        68
+      ],
+      "cz": 100,
+      "index_in_job": 64,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 1,
+      "seed": 2,
+      "qubits": [
+        67,
+        68
+      ],
+      "cz": 4,
+      "index_in_job": 65,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 4,
+      "seed": 2,
+      "qubits": [
+        67,
+        68
+      ],
+      "cz": 10,
+      "index_in_job": 66,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 12,
+      "seed": 2,
+      "qubits": [
+        67,
+        68
+      ],
+      "cz": 25,
+      "index_in_job": 67,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 32,
+      "seed": 2,
+      "qubits": [
+        67,
+        68
+      ],
+      "cz": 47,
+      "index_in_job": 68,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 64,
+      "seed": 2,
+      "qubits": [
+        67,
+        68
+      ],
+      "cz": 102,
+      "index_in_job": 69,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 1,
+      "seed": 3,
+      "qubits": [
+        67,
+        68
+      ],
+      "cz": 4,
+      "index_in_job": 70,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 4,
+      "seed": 3,
+      "qubits": [
+        67,
+        68
+      ],
+      "cz": 8,
+      "index_in_job": 71,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 12,
+      "seed": 3,
+      "qubits": [
+        67,
+        68
+      ],
+      "cz": 22,
+      "index_in_job": 72,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 32,
+      "seed": 3,
+      "qubits": [
+        67,
+        68
+      ],
+      "cz": 57,
+      "index_in_job": 73,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    },
+    {
+      "kind": "2q",
+      "length": 64,
+      "seed": 3,
+      "qubits": [
+        67,
+        68
+      ],
+      "cz": 103,
+      "index_in_job": 74,
+      "job_id": "dc1qq6ls2omc738b0l4g"
+    }
+  ],
+  "calibration_at_submit": {
+    "last_update": "2026-11-23T10:37:09+08:00",
+    "readout_error": {
+      "67": 0.005615234375,
+      "68": 0.0040283203125,
+      "57": 0.00732421875,
+      "66": 0.0084228515625,
+      "59": 0.0047607421875
+    },
+    "cz_error": {
+      "57-67": 0.0019096317195199941,
+      "66-67": 0.0019861299816562594,
+      "67-68": 0.0009912156824169738
+    },
+    "sx_error": {
+      "67": 0.0001672669542592756,
+      "68": 0.00015078032616715098,
+      "57": 0.0002180827643621764,
+      "66": 0.00046591561945389173,
+      "59": 0.000268790930235226
+    }
+  },
+  "submitted_at": 1795403034.4297462
+}

@@ -1,0 +1,16 @@
+# Same topology and tensors as benchmark_4q.yaml with a longer lifetime (50 ns) and a weaker field. It needs
+# many more Trotter steps, so it is used only as a starting point for the regime scan. Not literature values.
+name: minimal_4q
+description: Unscaled starting point of the regime scan.
+field:
+  B_mT: 0.5
+  theta: {start_deg: 0.0, stop_deg: 180.0, n: 19}
+electrons:
+  - {name: S1, g_shift: 0.0}
+  - {name: S2, g_shift: 0.0}
+nuclei:
+  - {name: N_a, electron: 0, spin: 0.5, A_mT: [-0.1, -0.1, 1.0], source: "model choice: axial tensor"}
+  - {name: N_b, electron: 0, spin: 0.5, A_mT: [0.3, 0.3, 0.3], source: "model choice: isotropic"}
+exchange_J_mT: 0.0
+dipolar_D_mT: 0.0
+recombination: {k_S_per_us: 20.0, k_T_per_us: 20.0}

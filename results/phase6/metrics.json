@@ -1,0 +1,78 @@
+{
+  "classical": {
+    "n_qubits": [
+      4,
+      8,
+      12
+    ],
+    "exact_seconds_per_theta": [
+      0.01894238463750011,
+      0.14139304447330928,
+      86.95200995608631
+    ],
+    "memory_bytes_dense": [
+      4096,
+      1048576,
+      268435456
+    ],
+    "log_fit_slope": 1.053963706385041,
+    "log_fit_intercept": -8.917445869318806,
+    "time_budget_seconds": 86400.0,
+    "crossover_qubits_time": 19.24562364076377,
+    "crossover_qubits_memory_120GB": 16.402121724797393,
+    "asymptotic_slope_ln8": 2.0794415416798357
+  },
+  "resources": {
+    "haberkorn": {
+      "two_qubit_gates_per_circuit": [
+        2402,
+        7202,
+        12002
+      ],
+      "depth": [
+        6010,
+        18010,
+        30010
+      ],
+      "n_qubits": [
+        4,
+        8,
+        12
+      ]
+    },
+    "quantum_jump": {
+      "two_qubit_gates_per_circuit": [
+        6014,
+        10838,
+        15662
+      ],
+      "depth": [
+        15840,
+        27900,
+        39960
+      ],
+      "n_qubits": [
+        6,
+        10,
+        14
+      ]
+    },
+    "post_selection": {
+      "two_qubit_gates_per_circuit": [
+        2414,
+        7238,
+        12062
+      ],
+      "depth": [
+        6040,
+        18100,
+        30160
+      ],
+      "n_qubits": [
+        5,
+        9,
+        13
+      ]
+    }
+  }
+}

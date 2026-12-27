@@ -1,0 +1,22 @@
+# The benchmark model: 2 electron spins + 2 spin-1/2 nuclei, both coupled to electron S1.
+#
+# These are NOT literature values for a molecule. The parameters were scaled so that the circuits fit on
+# current hardware: one hyperfine oscillation per lifetime (A_zz / k = 1) and a Zeeman frequency of
+# 2 A_zz (see rpbench/benchmarks/regime_scan.py). The lifetime 1/k = 5.7 ns and the field of 2 mT are far
+# from cryptochrome conditions.
+#
+# Units: couplings in mT (times gamma_e gives rad/us), rates in 1/us, time in us.
+name: benchmark_4q
+description: Scaled 4-qubit radical pair used for every hardware run in the paper.
+field:
+  B_mT: 2.0
+  theta: {start_deg: 0.0, stop_deg: 180.0, n: 19}
+electrons:
+  - {name: S1, g_shift: 0.0}
+  - {name: S2, g_shift: 0.0}
+nuclei:
+  - {name: N_a, electron: 0, spin: 0.5, A_mT: [-0.1, -0.1, 1.0], source: "model choice: axial tensor, the origin of the anisotropy"}
+  - {name: N_b, electron: 0, spin: 0.5, A_mT: [0.3, 0.3, 0.3], source: "model choice: isotropic"}
+exchange_J_mT: 0.0
+dipolar_D_mT: 0.0
+recombination: {k_S_per_us: 176.0859627, k_T_per_us: 176.0859627}  # equal rates: route 1 is exact

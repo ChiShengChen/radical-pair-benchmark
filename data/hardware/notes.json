@@ -1,0 +1,18 @@
+{
+  "ibm_fez__minimal": "Inverted anisotropy, traced to a defective hub qubit (23).",
+  "ibm_fez__fez_avoid23": "Same device four weeks later with a layout that avoids qubit 23 (hub 143): the shape is correct.",
+  "ibm_kingston__minimal": "Level affected by a layout artefact at t = 0: the zero-step circuits were placed on a misreading qubit. The shape is valid; use minimal_raw for the level.",
+  "ibm_kingston__zne_partial": "Same t = 0 layout artefact as minimal (level only). Noise scales 1, 1.5, 2 by folding part of the Trotter steps.",
+  "ibm_kingston__minimal_raw": "One pinned layout for every circuit. This is the level and V_fit to quote for ibm_kingston.",
+  "ibm_kingston__minimal_raw_r2": "Repeat of minimal_raw four weeks later on the same qubits.",
+  "ibm_kingston__route3_raw": "Route 3 (post-selection): inverted. The controls below attribute it to a non-stationary coherent error on the system qubits while they idle.",
+  "ibm_kingston__route1_r3layout": "Control for route3_raw: route 1 on the same qubits 40 minutes later passes, so the qubits are sound for gates.",
+  "ibm_kingston__route1_idle": "Control for route3_raw: route 1 with each ancilla cycle replaced by a 4.4 us idle delay and no mid-circuit measurement. Inverted in the same way.",
+  "ibm_kingston__route3_rerun": "Route 3 again, same circuits and qubits, 40 minutes after route3_raw: passes narrowly.",
+  "ibm_kingston__route1_idle_dd": "route1_idle with an X-X echo in every idle window: the inversion is gone, and so is most of the contrast (below 3 sigma).",
+  "ibm_kingston__route3_dd": "Route 3 with an X-X echo during every ancilla cycle: no longer inverted, but the shape correlation stays below 0.5.",
+  "ibm_kingston__route3_dd_8": "Route 3 with 8 steps (8 ancilla checks) and the echo: passes.",
+  "ibm_kingston__route3_dd_8_r2": "Repeat of route3_dd_8, same day, same qubits.",
+  "ibm_kingston__route3_dd_8_r3": "Repeat of route3_dd_8, same day, same qubits.",
+  "ibm_marrakesh__marrakesh6": "Third device, 6 angles instead of 10."
+}

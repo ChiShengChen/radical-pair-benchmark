@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.mypy_cache/
+.pytest_cache/
+*.egg-info/
+build/
+.venv/
+figures/*.pdf
+results/phase4/checkpoints/
+data/hardware/pending/

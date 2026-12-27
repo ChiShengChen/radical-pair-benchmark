@@ -1,0 +1,176 @@
+{
+  "phase": 6,
+  "checks": [
+    {
+      "name": "V_convergence[4q/haberkorn]",
+      "passed": true,
+      "measured": 0.00003614692576589529,
+      "threshold": 0.005,
+      "comparison": "<",
+      "detail": "|V_trotter - V_exact| at n_steps=200 on 4 nuclear configs",
+      "severity": "blocker"
+    },
+    {
+      "name": "curve_convergence[4q/haberkorn]",
+      "passed": true,
+      "measured": 0.000037702498319691635,
+      "threshold": 0.005,
+      "comparison": "<",
+      "detail": "max_theta curve error at the finest step",
+      "severity": "blocker"
+    },
+    {
+      "name": "V_convergence[4q/quantum_jump]",
+      "passed": true,
+      "measured": 0.00005035281952633919,
+      "threshold": 0.005,
+      "comparison": "<",
+      "detail": "|V_trotter - V_exact| at n_steps=200 on 4 nuclear configs",
+      "severity": "blocker"
+    },
+    {
+      "name": "curve_convergence[4q/quantum_jump]",
+      "passed": true,
+      "measured": 0.0000272977252221418,
+      "threshold": 0.005,
+      "comparison": "<",
+      "detail": "max_theta curve error at the finest step",
+      "severity": "blocker"
+    },
+    {
+      "name": "V_convergence[4q/post_selection]",
+      "passed": true,
+      "measured": 0.00003650978407181149,
+      "threshold": 0.005,
+      "comparison": "<",
+      "detail": "|V_trotter - V_exact| at n_steps=200 on 4 nuclear configs",
+      "severity": "blocker"
+    },
+    {
+      "name": "curve_convergence[4q/post_selection]",
+      "passed": true,
+      "measured": 0.000037635130948676654,
+      "threshold": 0.005,
+      "comparison": "<",
+      "detail": "max_theta curve error at the finest step",
+      "severity": "blocker"
+    },
+    {
+      "name": "V_convergence[8q/haberkorn]",
+      "passed": true,
+      "measured": 2.93890506657124e-6,
+      "threshold": 0.005,
+      "comparison": "<",
+      "detail": "|V_trotter - V_exact| at n_steps=200 on 64 nuclear configs",
+      "severity": "blocker"
+    },
+    {
+      "name": "curve_convergence[8q/haberkorn]",
+      "passed": true,
+      "measured": 0.000021094977238678148,
+      "threshold": 0.005,
+      "comparison": "<",
+      "detail": "max_theta curve error at the finest step",
+      "severity": "blocker"
+    },
+    {
+      "name": "V_convergence[8q/quantum_jump]",
+      "passed": true,
+      "measured": 0.000018084840925997048,
+      "threshold": 0.005,
+      "comparison": "<",
+      "detail": "|V_trotter - V_exact| at n_steps=200 on 64 nuclear configs",
+      "severity": "blocker"
+    },
+    {
+      "name": "curve_convergence[8q/quantum_jump]",
+      "passed": true,
+      "measured": 0.000012657631836776595,
+      "threshold": 0.005,
+      "comparison": "<",
+      "detail": "max_theta curve error at the finest step",
+      "severity": "blocker"
+    },
+    {
+      "name": "V_convergence[8q/post_selection]",
+      "passed": true,
+      "measured": 2.4819388442509638e-6,
+      "threshold": 0.005,
+      "comparison": "<",
+      "detail": "|V_trotter - V_exact| at n_steps=200 on 64 nuclear configs",
+      "severity": "blocker"
+    },
+    {
+      "name": "curve_convergence[8q/post_selection]",
+      "passed": true,
+      "measured": 0.00002057554489287572,
+      "threshold": 0.005,
+      "comparison": "<",
+      "detail": "max_theta curve error at the finest step",
+      "severity": "blocker"
+    },
+    {
+      "name": "V_convergence[12q/haberkorn]",
+      "passed": true,
+      "measured": 1.5690790127059762e-6,
+      "threshold": 0.005,
+      "comparison": "<",
+      "detail": "|V_trotter - V_exact| at n_steps=200 on 64 nuclear configs",
+      "severity": "blocker"
+    },
+    {
+      "name": "curve_convergence[12q/haberkorn]",
+      "passed": true,
+      "measured": 0.000018881751644550526,
+      "threshold": 0.005,
+      "comparison": "<",
+      "detail": "max_theta curve error at the finest step",
+      "severity": "blocker"
+    },
+    {
+      "name": "V_convergence[12q/quantum_jump]",
+      "passed": true,
+      "measured": 0.000017200918117590835,
+      "threshold": 0.005,
+      "comparison": "<",
+      "detail": "|V_trotter - V_exact| at n_steps=200 on 64 nuclear configs",
+      "severity": "blocker"
+    },
+    {
+      "name": "curve_convergence[12q/quantum_jump]",
+      "passed": true,
+      "measured": 0.00001318108881964708,
+      "threshold": 0.005,
+      "comparison": "<",
+      "detail": "max_theta curve error at the finest step",
+      "severity": "blocker"
+    },
+    {
+      "name": "V_convergence[12q/post_selection]",
+      "passed": true,
+      "measured": 1.1521130761638076e-6,
+      "threshold": 0.005,
+      "comparison": "<",
+      "detail": "|V_trotter - V_exact| at n_steps=200 on 64 nuclear configs",
+      "severity": "blocker"
+    },
+    {
+      "name": "curve_convergence[12q/post_selection]",
+      "passed": true,
+      "measured": 0.000018819880653220267,
+      "threshold": 0.005,
+      "comparison": "<",
+      "detail": "max_theta curve error at the finest step",
+      "severity": "blocker"
+    },
+    {
+      "name": "scaling_fit_is_exponential",
+      "passed": true,
+      "measured": 1.053963706385041,
+      "threshold": 0.5,
+      "comparison": ">",
+      "detail": "log-time slope per qubit (dense O(8^n) would give ln 8 = 2.08 asymptotically)",
+      "severity": "warning"
+    }
+  ]
+}

@@ -1,0 +1,320 @@
+{
+  "phase": 5,
+  "checks": [
+    {
+      "name": "anisotropy_detected[ibm_fez__minimal]",
+      "passed": true,
+      "measured": 0.05065722750405345,
+      "threshold": 0.010781330670399675,
+      "comparison": ">",
+      "detail": "raw V_fit vs 3 sigma of its shot noise (sigma=0.0036)",
+      "severity": "warning"
+    },
+    {
+      "name": "benchmark_verdict[ibm_fez__minimal]",
+      "passed": false,
+      "measured": -0.6689153926412151,
+      "threshold": 0.5,
+      "comparison": ">",
+      "detail": "FAIL: shape correlation with the reference = -0.67",
+      "severity": "warning"
+    },
+    {
+      "name": "zne_improves_V_fit[ibm_fez__minimal]",
+      "passed": true,
+      "measured": 0.0003381784282426581,
+      "threshold": 0.04698168377354672,
+      "comparison": "<",
+      "detail": "noise scales [1.0, 3.0]: |raw - ideal|=0.0470 -> |zne - ideal|=0.0003",
+      "severity": "warning"
+    },
+    {
+      "name": "anisotropy_detected[ibm_kingston__minimal]",
+      "passed": true,
+      "measured": 0.07893469549753253,
+      "threshold": 0.024124889046551443,
+      "comparison": ">",
+      "detail": "raw V_fit vs 3 sigma of its shot noise (sigma=0.0080)",
+      "severity": "warning"
+    },
+    {
+      "name": "benchmark_verdict[ibm_kingston__minimal]",
+      "passed": true,
+      "measured": 0.8136402711380473,
+      "threshold": 0.5,
+      "comparison": ">",
+      "detail": "PASS: shape correlation with the reference = 0.81",
+      "severity": "warning"
+    },
+    {
+      "name": "zne_improves_V_fit[ibm_kingston__minimal]",
+      "passed": false,
+      "measured": 0.03711305871021041,
+      "threshold": 0.018704215780067646,
+      "comparison": "<",
+      "detail": "noise scales [1.0, 3.0]: |raw - ideal|=0.0187 -> |zne - ideal|=0.0371",
+      "severity": "warning"
+    },
+    {
+      "name": "anisotropy_detected[ibm_kingston__zne_partial]",
+      "passed": true,
+      "measured": 0.1141982608183256,
+      "threshold": 0.02398949605408183,
+      "comparison": ">",
+      "detail": "raw V_fit vs 3 sigma of its shot noise (sigma=0.0080)",
+      "severity": "warning"
+    },
+    {
+      "name": "benchmark_verdict[ibm_kingston__zne_partial]",
+      "passed": true,
+      "measured": 0.9517859321566567,
+      "threshold": 0.5,
+      "comparison": ">",
+      "detail": "PASS: shape correlation with the reference = 0.95",
+      "severity": "warning"
+    },
+    {
+      "name": "zne_improves_V_fit[ibm_kingston__zne_partial]",
+      "passed": false,
+      "measured": 0.05333451928859066,
+      "threshold": 0.016559349540725424,
+      "comparison": "<",
+      "detail": "noise scales [1.0, 1.5, 2.0]: |raw - ideal|=0.0166 -> |zne - ideal|=0.0533",
+      "severity": "warning"
+    },
+    {
+      "name": "anisotropy_detected[ibm_fez__fez_avoid23]",
+      "passed": true,
+      "measured": 0.03170045161562472,
+      "threshold": 0.01063614441378092,
+      "comparison": ">",
+      "detail": "raw V_fit vs 3 sigma of its shot noise (sigma=0.0035)",
+      "severity": "warning"
+    },
+    {
+      "name": "benchmark_verdict[ibm_fez__fez_avoid23]",
+      "passed": true,
+      "measured": 0.8873522799502402,
+      "threshold": 0.5,
+      "comparison": ">",
+      "detail": "PASS: shape correlation with the reference = 0.89",
+      "severity": "warning"
+    },
+    {
+      "name": "anisotropy_detected[ibm_kingston__minimal_raw]",
+      "passed": true,
+      "measured": 0.06278202400724946,
+      "threshold": 0.008979744653089306,
+      "comparison": ">",
+      "detail": "raw V_fit vs 3 sigma of its shot noise (sigma=0.0030)",
+      "severity": "warning"
+    },
+    {
+      "name": "benchmark_verdict[ibm_kingston__minimal_raw]",
+      "passed": true,
+      "measured": 0.9775757467357936,
+      "threshold": 0.5,
+      "comparison": ">",
+      "detail": "PASS: shape correlation with the reference = 0.98",
+      "severity": "warning"
+    },
+    {
+      "name": "anisotropy_detected[ibm_kingston__route3_raw]",
+      "passed": true,
+      "measured": 0.08190202165254197,
+      "threshold": 0.04234812111108216,
+      "comparison": ">",
+      "detail": "raw V_fit vs 3 sigma of its shot noise (sigma=0.0141)",
+      "severity": "warning"
+    },
+    {
+      "name": "benchmark_verdict[ibm_kingston__route3_raw]",
+      "passed": false,
+      "measured": -0.4801430923270486,
+      "threshold": 0.5,
+      "comparison": ">",
+      "detail": "FAIL: shape correlation with the reference = -0.48",
+      "severity": "warning"
+    },
+    {
+      "name": "anisotropy_detected[ibm_kingston__route1_idle]",
+      "passed": true,
+      "measured": 0.1090492325298018,
+      "threshold": 0.00992978199774446,
+      "comparison": ">",
+      "detail": "raw V_fit vs 3 sigma of its shot noise (sigma=0.0033)",
+      "severity": "warning"
+    },
+    {
+      "name": "benchmark_verdict[ibm_kingston__route1_idle]",
+      "passed": false,
+      "measured": -0.6644602077148396,
+      "threshold": 0.5,
+      "comparison": ">",
+      "detail": "FAIL: shape correlation with the reference = -0.66",
+      "severity": "warning"
+    },
+    {
+      "name": "anisotropy_detected[ibm_kingston__route1_r3layout]",
+      "passed": true,
+      "measured": 0.06814270734841406,
+      "threshold": 0.009775593506791243,
+      "comparison": ">",
+      "detail": "raw V_fit vs 3 sigma of its shot noise (sigma=0.0033)",
+      "severity": "warning"
+    },
+    {
+      "name": "benchmark_verdict[ibm_kingston__route1_r3layout]",
+      "passed": true,
+      "measured": 0.8356532703553523,
+      "threshold": 0.5,
+      "comparison": ">",
+      "detail": "PASS: shape correlation with the reference = 0.84",
+      "severity": "warning"
+    },
+    {
+      "name": "anisotropy_detected[ibm_kingston__route3_rerun]",
+      "passed": true,
+      "measured": 0.06109748908790354,
+      "threshold": 0.04039811329444435,
+      "comparison": ">",
+      "detail": "raw V_fit vs 3 sigma of its shot noise (sigma=0.0135)",
+      "severity": "warning"
+    },
+    {
+      "name": "benchmark_verdict[ibm_kingston__route3_rerun]",
+      "passed": true,
+      "measured": 0.6329609009802281,
+      "threshold": 0.5,
+      "comparison": ">",
+      "detail": "PASS: shape correlation with the reference = 0.63",
+      "severity": "warning"
+    },
+    {
+      "name": "anisotropy_detected[ibm_kingston__route1_idle_dd]",
+      "passed": true,
+      "measured": 0.022201036271701863,
+      "threshold": 0.010961868744909977,
+      "comparison": ">",
+      "detail": "raw V_fit vs 3 sigma of its shot noise (sigma=0.0037)",
+      "severity": "warning"
+    },
+    {
+      "name": "benchmark_verdict[ibm_kingston__route1_idle_dd]",
+      "passed": false,
+      "measured": 0.19902182182251116,
+      "threshold": 0.5,
+      "comparison": ">",
+      "detail": "FAIL: shape correlation with the reference = 0.20",
+      "severity": "warning"
+    },
+    {
+      "name": "anisotropy_detected[ibm_kingston__route3_dd]",
+      "passed": true,
+      "measured": 0.04207860561696482,
+      "threshold": 0.03679687106452623,
+      "comparison": ">",
+      "detail": "raw V_fit vs 3 sigma of its shot noise (sigma=0.0123)",
+      "severity": "warning"
+    },
+    {
+      "name": "benchmark_verdict[ibm_kingston__route3_dd]",
+      "passed": false,
+      "measured": 0.3935018529461371,
+      "threshold": 0.5,
+      "comparison": ">",
+      "detail": "FAIL: shape correlation with the reference = 0.39",
+      "severity": "warning"
+    },
+    {
+      "name": "anisotropy_detected[ibm_kingston__route3_dd_8]",
+      "passed": true,
+      "measured": 0.0727842026528027,
+      "threshold": 0.040378037847594646,
+      "comparison": ">",
+      "detail": "raw V_fit vs 3 sigma of its shot noise (sigma=0.0135)",
+      "severity": "warning"
+    },
+    {
+      "name": "benchmark_verdict[ibm_kingston__route3_dd_8]",
+      "passed": true,
+      "measured": 0.6869882144407538,
+      "threshold": 0.5,
+      "comparison": ">",
+      "detail": "PASS: shape correlation with the reference = 0.69",
+      "severity": "warning"
+    },
+    {
+      "name": "anisotropy_detected[ibm_kingston__minimal_raw_r2]",
+      "passed": true,
+      "measured": 0.06375299384218792,
+      "threshold": 0.00907566333371094,
+      "comparison": ">",
+      "detail": "raw V_fit vs 3 sigma of its shot noise (sigma=0.0030)",
+      "severity": "warning"
+    },
+    {
+      "name": "benchmark_verdict[ibm_kingston__minimal_raw_r2]",
+      "passed": true,
+      "measured": 0.9903643646301397,
+      "threshold": 0.5,
+      "comparison": ">",
+      "detail": "PASS: shape correlation with the reference = 0.99",
+      "severity": "warning"
+    },
+    {
+      "name": "anisotropy_detected[ibm_kingston__route3_dd_8_r2]",
+      "passed": true,
+      "measured": 0.06536995792459493,
+      "threshold": 0.040735839246550345,
+      "comparison": ">",
+      "detail": "raw V_fit vs 3 sigma of its shot noise (sigma=0.0136)",
+      "severity": "warning"
+    },
+    {
+      "name": "benchmark_verdict[ibm_kingston__route3_dd_8_r2]",
+      "passed": true,
+      "measured": 0.6177355439815762,
+      "threshold": 0.5,
+      "comparison": ">",
+      "detail": "PASS: shape correlation with the reference = 0.62",
+      "severity": "warning"
+    },
+    {
+      "name": "anisotropy_detected[ibm_kingston__route3_dd_8_r3]",
+      "passed": true,
+      "measured": 0.06954625322631156,
+      "threshold": 0.03987533772876593,
+      "comparison": ">",
+      "detail": "raw V_fit vs 3 sigma of its shot noise (sigma=0.0133)",
+      "severity": "warning"
+    },
+    {
+      "name": "benchmark_verdict[ibm_kingston__route3_dd_8_r3]",
+      "passed": true,
+      "measured": 0.7236493450820595,
+      "threshold": 0.5,
+      "comparison": ">",
+      "detail": "PASS: shape correlation with the reference = 0.72",
+      "severity": "warning"
+    },
+    {
+      "name": "anisotropy_detected[ibm_marrakesh__marrakesh6]",
+      "passed": true,
+      "measured": 0.11387821878504667,
+      "threshold": 0.013461069608812076,
+      "comparison": ">",
+      "detail": "raw V_fit vs 3 sigma of its shot noise (sigma=0.0045)",
+      "severity": "warning"
+    },
+    {
+      "name": "benchmark_verdict[ibm_marrakesh__marrakesh6]",
+      "passed": true,
+      "measured": 0.9706340507018778,
+      "threshold": 0.5,
+      "comparison": ">",
+      "detail": "PASS: shape correlation with the reference = 0.97",
+      "severity": "warning"
+    }
+  ]
+}

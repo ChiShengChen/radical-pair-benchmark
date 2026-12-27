@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "radical-pair-benchmark"
+version = "1.0.0"
+description = "Radical-pair spin dynamics as a hardware benchmark for open-system quantum simulation"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+authors = [{ name = "Chi-Sheng Chen" }]
+dependencies = [
+  "qiskit", "qiskit-aer", "qiskit-ibm-runtime", "qutip",
+  "numpy", "scipy", "matplotlib", "pylatexenc", "h5py", "pyyaml", "pydantic",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "mypy", "types-PyYAML"]
+
+[tool.setuptools.packages.find]
+include = ["rpbench*"]
+
+[tool.setuptools.package-data]
+"rpbench.hamiltonians" = ["*.yaml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[tool.mypy]
+python_version = "3.11"
+ignore_missing_imports = true
+check_untyped_defs = true
+files = ["rpbench", "tests", "run_pipeline.py"]

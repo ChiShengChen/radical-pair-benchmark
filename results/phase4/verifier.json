@@ -1,0 +1,437 @@
+{
+  "phase": 4,
+  "checks": [
+    {
+      "name": "zne_improves[range/Sherbrooke/haberkorn]",
+      "passed": true,
+      "measured": 0.015844016002464774,
+      "threshold": 0.021625954719924505,
+      "comparison": "<",
+      "detail": "n_steps=16: |raw - ideal|=0.0216 -> |zne - ideal|=0.0158 (ideal 0.0735)",
+      "severity": "warning"
+    },
+    {
+      "name": "zne_improvement_significant[range/Sherbrooke/haberkorn]",
+      "passed": false,
+      "measured": 1.1614254625777487,
+      "threshold": 2.0,
+      "comparison": ">",
+      "detail": "z = reduction/sigma, sigma=0.0050 (sd raw 0.0031, sd zne 0.0039)",
+      "severity": "warning"
+    },
+    {
+      "name": "zne_improves[fit/Sherbrooke/haberkorn]",
+      "passed": true,
+      "measured": 0.0215098126716513,
+      "threshold": 0.02646886216398972,
+      "comparison": "<",
+      "detail": "n_steps=16: |raw - ideal|=0.0265 -> |zne - ideal|=0.0215 (ideal 0.0739)",
+      "severity": "blocker"
+    },
+    {
+      "name": "zne_improvement_significant[fit/Sherbrooke/haberkorn]",
+      "passed": false,
+      "measured": 1.948341606598269,
+      "threshold": 2.0,
+      "comparison": ">",
+      "detail": "z = reduction/sigma, sigma=0.0025 (sd raw 0.0016, sd zne 0.0020)",
+      "severity": "blocker"
+    },
+    {
+      "name": "pec_improves[range/Sherbrooke/haberkorn]",
+      "passed": true,
+      "measured": 0.00045936026695996,
+      "threshold": 0.009292196870794397,
+      "comparison": "<",
+      "detail": "n_steps=4: |raw - ideal|=0.0093 -> |pec - ideal|=0.0005 (ideal 0.0411)",
+      "severity": "warning"
+    },
+    {
+      "name": "pec_improvement_significant[range/Sherbrooke/haberkorn]",
+      "passed": false,
+      "measured": 1.49397890649473,
+      "threshold": 2.0,
+      "comparison": ">",
+      "detail": "z = reduction/sigma, sigma=0.0059 (sd raw 0.0009, sd pec 0.0058)",
+      "severity": "warning"
+    },
+    {
+      "name": "pec_improves[fit/Sherbrooke/haberkorn]",
+      "passed": true,
+      "measured": 0.0029002302867252167,
+      "threshold": 0.0111563379260089,
+      "comparison": "<",
+      "detail": "n_steps=4: |raw - ideal|=0.0112 -> |pec - ideal|=0.0029 (ideal 0.0411)",
+      "severity": "blocker"
+    },
+    {
+      "name": "pec_improvement_significant[fit/Sherbrooke/haberkorn]",
+      "passed": true,
+      "measured": 2.6788170068477233,
+      "threshold": 2.0,
+      "comparison": ">",
+      "detail": "z = reduction/sigma, sigma=0.0031 (sd raw 0.0004, sd pec 0.0031)",
+      "severity": "blocker"
+    },
+    {
+      "name": "zne_improves[range/Sherbrooke/post_selection]",
+      "passed": true,
+      "measured": 0.027101026731217205,
+      "threshold": 0.029582571695538164,
+      "comparison": "<",
+      "detail": "n_steps=16: |raw - ideal|=0.0296 -> |zne - ideal|=0.0271 (ideal 0.0741)",
+      "severity": "warning"
+    },
+    {
+      "name": "zne_improvement_significant[range/Sherbrooke/post_selection]",
+      "passed": false,
+      "measured": 0.5225217802971173,
+      "threshold": 2.0,
+      "comparison": ">",
+      "detail": "z = reduction/sigma, sigma=0.0047 (sd raw 0.0030, sd zne 0.0037)",
+      "severity": "warning"
+    },
+    {
+      "name": "zne_improves[fit/Sherbrooke/post_selection]",
+      "passed": true,
+      "measured": 0.028082214283731186,
+      "threshold": 0.030007979653168183,
+      "comparison": "<",
+      "detail": "n_steps=16: |raw - ideal|=0.0300 -> |zne - ideal|=0.0281 (ideal 0.0745)",
+      "severity": "blocker"
+    },
+    {
+      "name": "zne_improvement_significant[fit/Sherbrooke/post_selection]",
+      "passed": false,
+      "measured": 0.7082863359377782,
+      "threshold": 2.0,
+      "comparison": ">",
+      "detail": "z = reduction/sigma, sigma=0.0027 (sd raw 0.0017, sd zne 0.0022)",
+      "severity": "blocker"
+    },
+    {
+      "name": "pec_improves[range/Sherbrooke/post_selection]",
+      "passed": true,
+      "measured": 0.010699296873065957,
+      "threshold": 0.012628675541831454,
+      "comparison": "<",
+      "detail": "n_steps=4: |raw - ideal|=0.0126 -> |pec - ideal|=0.0107 (ideal 0.0417)",
+      "severity": "warning"
+    },
+    {
+      "name": "pec_improvement_significant[range/Sherbrooke/post_selection]",
+      "passed": false,
+      "measured": 0.05975880136349654,
+      "threshold": 2.0,
+      "comparison": ">",
+      "detail": "z = reduction/sigma, sigma=0.0323 (sd raw 0.0010, sd pec 0.0323)",
+      "severity": "warning"
+    },
+    {
+      "name": "pec_improves[fit/Sherbrooke/post_selection]",
+      "passed": false,
+      "measured": 0.013242332608220362,
+      "threshold": 0.012513349690205493,
+      "comparison": "<",
+      "detail": "n_steps=4: |raw - ideal|=0.0125 -> |pec - ideal|=0.0132 (ideal 0.0417)",
+      "severity": "blocker"
+    },
+    {
+      "name": "pec_improvement_significant[fit/Sherbrooke/post_selection]",
+      "passed": false,
+      "measured": -0.0581744854362513,
+      "threshold": 2.0,
+      "comparison": ">",
+      "detail": "z = reduction/sigma, sigma=0.0125 (sd raw 0.0005, sd pec 0.0125)",
+      "severity": "blocker"
+    },
+    {
+      "name": "zne_improves[range/Sherbrooke/quantum_jump]",
+      "passed": false,
+      "measured": 0.029350045590407443,
+      "threshold": 0.0028038427139589345,
+      "comparison": "<",
+      "detail": "n_steps=16: |raw - ideal|=0.0028 -> |zne - ideal|=0.0294 (ideal 0.0709)",
+      "severity": "warning"
+    },
+    {
+      "name": "zne_improvement_significant[range/Sherbrooke/quantum_jump]",
+      "passed": false,
+      "measured": -3.934262780559658,
+      "threshold": 2.0,
+      "comparison": ">",
+      "detail": "z = reduction/sigma, sigma=0.0067 (sd raw 0.0041, sd zne 0.0053)",
+      "severity": "warning"
+    },
+    {
+      "name": "zne_improves[fit/Sherbrooke/quantum_jump]",
+      "passed": false,
+      "measured": 0.061711733811500226,
+      "threshold": 0.05842973703701027,
+      "comparison": "<",
+      "detail": "n_steps=16: |raw - ideal|=0.0584 -> |zne - ideal|=0.0617 (ideal 0.0712)",
+      "severity": "blocker"
+    },
+    {
+      "name": "zne_improvement_significant[fit/Sherbrooke/quantum_jump]",
+      "passed": false,
+      "measured": -0.8480354049958836,
+      "threshold": 2.0,
+      "comparison": ">",
+      "detail": "z = reduction/sigma, sigma=0.0039 (sd raw 0.0023, sd zne 0.0031)",
+      "severity": "blocker"
+    },
+    {
+      "name": "pec_improves[range/Sherbrooke/quantum_jump]",
+      "passed": false,
+      "measured": 0.25654710632937083,
+      "threshold": 0.028607571749127293,
+      "comparison": "<",
+      "detail": "n_steps=4: |raw - ideal|=0.0286 -> |pec - ideal|=0.2565 (ideal 0.0420)",
+      "severity": "warning"
+    },
+    {
+      "name": "pec_improvement_significant[range/Sherbrooke/quantum_jump]",
+      "passed": false,
+      "measured": -156.39964577780853,
+      "threshold": 2.0,
+      "comparison": ">",
+      "detail": "z = reduction/sigma, sigma=0.0015 (sd raw 0.0015, sd pec 0.0000)",
+      "severity": "warning"
+    },
+    {
+      "name": "pec_improves[fit/Sherbrooke/quantum_jump]",
+      "passed": true,
+      "measured": 0.027964914731882336,
+      "threshold": 0.031940171314281736,
+      "comparison": "<",
+      "detail": "n_steps=4: |raw - ideal|=0.0319 -> |pec - ideal|=0.0280 (ideal 0.0421)",
+      "severity": "blocker"
+    },
+    {
+      "name": "pec_improvement_significant[fit/Sherbrooke/quantum_jump]",
+      "passed": false,
+      "measured": null,
+      "threshold": 2.0,
+      "comparison": ">",
+      "detail": "spread not estimable: every pec bootstrap resample was unphysical (gamma^N too large for the sample budget)",
+      "severity": "blocker"
+    },
+    {
+      "name": "zne_improves[range/Torino/haberkorn]",
+      "passed": true,
+      "measured": 0.00816327828421344,
+      "threshold": 0.014160999770977685,
+      "comparison": "<",
+      "detail": "n_steps=16: |raw - ideal|=0.0142 -> |zne - ideal|=0.0082 (ideal 0.0735)",
+      "severity": "warning"
+    },
+    {
+      "name": "zne_improvement_significant[range/Torino/haberkorn]",
+      "passed": false,
+      "measured": 1.2002413187020902,
+      "threshold": 2.0,
+      "comparison": ">",
+      "detail": "z = reduction/sigma, sigma=0.0050 (sd raw 0.0033, sd zne 0.0038)",
+      "severity": "warning"
+    },
+    {
+      "name": "zne_improves[fit/Torino/haberkorn]",
+      "passed": true,
+      "measured": 0.009098013937640023,
+      "threshold": 0.014663361663420624,
+      "comparison": "<",
+      "detail": "n_steps=16: |raw - ideal|=0.0147 -> |zne - ideal|=0.0091 (ideal 0.0739)",
+      "severity": "blocker"
+    },
+    {
+      "name": "zne_improvement_significant[fit/Torino/haberkorn]",
+      "passed": true,
+      "measured": 2.0163687491523583,
+      "threshold": 2.0,
+      "comparison": ">",
+      "detail": "z = reduction/sigma, sigma=0.0028 (sd raw 0.0017, sd zne 0.0022)",
+      "severity": "blocker"
+    },
+    {
+      "name": "pec_improves[range/Torino/haberkorn]",
+      "passed": true,
+      "measured": 0.0010807770337924044,
+      "threshold": 0.004724142166366456,
+      "comparison": "<",
+      "detail": "n_steps=4: |raw - ideal|=0.0047 -> |pec - ideal|=0.0011 (ideal 0.0411)",
+      "severity": "warning"
+    },
+    {
+      "name": "pec_improvement_significant[range/Torino/haberkorn]",
+      "passed": false,
+      "measured": 0.8942185639662393,
+      "threshold": 2.0,
+      "comparison": ">",
+      "detail": "z = reduction/sigma, sigma=0.0041 (sd raw 0.0010, sd pec 0.0039)",
+      "severity": "warning"
+    },
+    {
+      "name": "pec_improves[fit/Torino/haberkorn]",
+      "passed": true,
+      "measured": 0.00229811227266314,
+      "threshold": 0.005057916785868026,
+      "comparison": "<",
+      "detail": "n_steps=4: |raw - ideal|=0.0051 -> |pec - ideal|=0.0023 (ideal 0.0411)",
+      "severity": "blocker"
+    },
+    {
+      "name": "pec_improvement_significant[fit/Torino/haberkorn]",
+      "passed": false,
+      "measured": 1.1185075120380077,
+      "threshold": 2.0,
+      "comparison": ">",
+      "detail": "z = reduction/sigma, sigma=0.0025 (sd raw 0.0005, sd pec 0.0024)",
+      "severity": "blocker"
+    },
+    {
+      "name": "zne_improves[range/Torino/post_selection]",
+      "passed": true,
+      "measured": 0.01698527696547824,
+      "threshold": 0.017011104602815477,
+      "comparison": "<",
+      "detail": "n_steps=16: |raw - ideal|=0.0170 -> |zne - ideal|=0.0170 (ideal 0.0741)",
+      "severity": "warning"
+    },
+    {
+      "name": "zne_improvement_significant[range/Torino/post_selection]",
+      "passed": false,
+      "measured": 0.0054536146721309185,
+      "threshold": 2.0,
+      "comparison": ">",
+      "detail": "z = reduction/sigma, sigma=0.0047 (sd raw 0.0032, sd zne 0.0035)",
+      "severity": "warning"
+    },
+    {
+      "name": "zne_improves[fit/Torino/post_selection]",
+      "passed": true,
+      "measured": 0.015423191095701803,
+      "threshold": 0.01885745620875931,
+      "comparison": "<",
+      "detail": "n_steps=16: |raw - ideal|=0.0189 -> |zne - ideal|=0.0154 (ideal 0.0745)",
+      "severity": "blocker"
+    },
+    {
+      "name": "zne_improvement_significant[fit/Torino/post_selection]",
+      "passed": false,
+      "measured": 1.1657523897094804,
+      "threshold": 2.0,
+      "comparison": ">",
+      "detail": "z = reduction/sigma, sigma=0.0029 (sd raw 0.0019, sd zne 0.0022)",
+      "severity": "blocker"
+    },
+    {
+      "name": "pec_improves[range/Torino/post_selection]",
+      "passed": false,
+      "measured": 0.004591888667320923,
+      "threshold": 0.003615564125492743,
+      "comparison": "<",
+      "detail": "n_steps=4: |raw - ideal|=0.0036 -> |pec - ideal|=0.0046 (ideal 0.0417)",
+      "severity": "warning"
+    },
+    {
+      "name": "pec_improvement_significant[range/Torino/post_selection]",
+      "passed": false,
+      "measured": -0.17117327116999445,
+      "threshold": 2.0,
+      "comparison": ">",
+      "detail": "z = reduction/sigma, sigma=0.0057 (sd raw 0.0012, sd pec 0.0056)",
+      "severity": "warning"
+    },
+    {
+      "name": "pec_improves[fit/Torino/post_selection]",
+      "passed": true,
+      "measured": 0.0017312448303404004,
+      "threshold": 0.00694841214388546,
+      "comparison": "<",
+      "detail": "n_steps=4: |raw - ideal|=0.0069 -> |pec - ideal|=0.0017 (ideal 0.0417)",
+      "severity": "blocker"
+    },
+    {
+      "name": "pec_improvement_significant[fit/Torino/post_selection]",
+      "passed": false,
+      "measured": 1.8036019377450438,
+      "threshold": 2.0,
+      "comparison": ">",
+      "detail": "z = reduction/sigma, sigma=0.0029 (sd raw 0.0005, sd pec 0.0028)",
+      "severity": "blocker"
+    },
+    {
+      "name": "zne_improves[range/Torino/quantum_jump]",
+      "passed": true,
+      "measured": 0.0425270709238011,
+      "threshold": 0.04513911391644526,
+      "comparison": "<",
+      "detail": "n_steps=16: |raw - ideal|=0.0451 -> |zne - ideal|=0.0425 (ideal 0.0709)",
+      "severity": "warning"
+    },
+    {
+      "name": "zne_improvement_significant[range/Torino/quantum_jump]",
+      "passed": false,
+      "measured": 0.4575048929369235,
+      "threshold": 2.0,
+      "comparison": ">",
+      "detail": "z = reduction/sigma, sigma=0.0057 (sd raw 0.0041, sd zne 0.0040)",
+      "severity": "warning"
+    },
+    {
+      "name": "zne_improves[fit/Torino/quantum_jump]",
+      "passed": true,
+      "measured": 0.05070183370347824,
+      "threshold": 0.052926707093384824,
+      "comparison": "<",
+      "detail": "n_steps=16: |raw - ideal|=0.0529 -> |zne - ideal|=0.0507 (ideal 0.0712)",
+      "severity": "blocker"
+    },
+    {
+      "name": "zne_improvement_significant[fit/Torino/quantum_jump]",
+      "passed": false,
+      "measured": 0.7055888726441104,
+      "threshold": 2.0,
+      "comparison": ">",
+      "detail": "z = reduction/sigma, sigma=0.0032 (sd raw 0.0020, sd zne 0.0024)",
+      "severity": "blocker"
+    },
+    {
+      "name": "pec_improves[range/Torino/quantum_jump]",
+      "passed": false,
+      "measured": 0.14965532069611726,
+      "threshold": 0.022165036199641417,
+      "comparison": "<",
+      "detail": "n_steps=4: |raw - ideal|=0.0222 -> |pec - ideal|=0.1497 (ideal 0.0420)",
+      "severity": "warning"
+    },
+    {
+      "name": "pec_improvement_significant[range/Torino/quantum_jump]",
+      "passed": false,
+      "measured": -109.55722320157042,
+      "threshold": 2.0,
+      "comparison": ">",
+      "detail": "z = reduction/sigma, sigma=0.0012 (sd raw 0.0012, sd pec 0.0000)",
+      "severity": "warning"
+    },
+    {
+      "name": "pec_improves[fit/Torino/quantum_jump]",
+      "passed": false,
+      "measured": 0.04225451817009457,
+      "threshold": 0.023342274863070687,
+      "comparison": "<",
+      "detail": "n_steps=4: |raw - ideal|=0.0233 -> |pec - ideal|=0.0423 (ideal 0.0421)",
+      "severity": "blocker"
+    },
+    {
+      "name": "pec_improvement_significant[fit/Torino/quantum_jump]",
+      "passed": false,
+      "measured": -0.31483741567261236,
+      "threshold": 2.0,
+      "comparison": ">",
+      "detail": "z = reduction/sigma, sigma=0.0601 (sd raw 0.0007, sd pec 0.0601)",
+      "severity": "blocker"
+    }
+  ]
+}

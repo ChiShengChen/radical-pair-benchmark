@@ -1,0 +1,86 @@
+{
+  "phase": 1,
+  "checks": [
+    {
+      "name": "analytic_delta_g_limit",
+      "passed": true,
+      "measured": 8.881784197001252e-16,
+      "threshold": 1e-6,
+      "comparison": "<",
+      "detail": "Phi_S vs closed form for the Delta-g mechanism (J=D=0, no nuclei), k_S != k_T included",
+      "severity": "blocker"
+    },
+    {
+      "name": "analytic_one_nucleus_zero_field",
+      "passed": true,
+      "measured": 1.3322676295501878e-15,
+      "threshold": 1e-6,
+      "comparison": "<",
+      "detail": "Phi_S vs 5/8 + 3/8 k^2/(k^2+a^2) (one nucleus, B=0, J=D=0)",
+      "severity": "blocker"
+    },
+    {
+      "name": "yield_conservation",
+      "passed": true,
+      "measured": 4.440892098500626e-16,
+      "threshold": 1e-8,
+      "comparison": "<",
+      "detail": "Phi_S + Phi_T = 1 across the theta sweep",
+      "severity": "blocker"
+    },
+    {
+      "name": "flat_sweep_at_zero_field",
+      "passed": true,
+      "measured": 0.0,
+      "threshold": 1e-9,
+      "comparison": "<",
+      "detail": "Phi_S(theta) must be constant when B = 0",
+      "severity": "blocker"
+    },
+    {
+      "name": "flat_sweep_isotropic_hyperfine",
+      "passed": true,
+      "measured": 5.551115123125783e-16,
+      "threshold": 1e-9,
+      "comparison": "<",
+      "detail": "a scalar hyperfine coupling gives no anisotropy (this is why A must be a tensor)",
+      "severity": "blocker"
+    },
+    {
+      "name": "mirror_symmetry_theta",
+      "passed": true,
+      "measured": 3.3306690738754696e-16,
+      "threshold": 1e-8,
+      "comparison": "<",
+      "detail": "Phi_S(theta) = Phi_S(pi - theta) for a diagonal tensor with the field in the xz plane",
+      "severity": "blocker"
+    },
+    {
+      "name": "liouville_vs_sylvester",
+      "passed": true,
+      "measured": 1.3322676295501878e-15,
+      "threshold": 1e-8,
+      "comparison": "<",
+      "detail": "Liouville-space sparse solve vs Hilbert-space Sylvester solve",
+      "severity": "blocker"
+    },
+    {
+      "name": "mesolve_cross_check",
+      "passed": true,
+      "measured": 2.5389690350152705e-12,
+      "threshold": 0.00001,
+      "comparison": "<",
+      "detail": "QuTiP mesolve + quadrature vs exact linear solve at one theta",
+      "severity": "warning"
+    },
+    {
+      "name": "anisotropy_present",
+      "passed": true,
+      "measured": 0.06910178874030477,
+      "threshold": 0.01,
+      "comparison": ">",
+      "detail": "anisotropy visibility of the exact curve; a degenerate model cannot be a benchmark",
+      "severity": "blocker"
+    }
+  ]
+}

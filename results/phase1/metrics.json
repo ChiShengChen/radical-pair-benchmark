@@ -1,0 +1,14 @@
+{
+  "V_exact": 0.06910178874030477,
+  "phi_S_min": 0.8944530757467897,
+  "phi_S_max": 0.9582708581590391,
+  "phi_S_mean": 0.9235330021931352,
+  "trotter_estimate": {
+    "T_max_us": 0.03407426638670954,
+    "dt_us": 0.004985363348540202,
+    "n_steps": 7,
+    "two_qubit_gates_per_step": 6,
+    "two_qubit_gates_full_time": 42
+  },
+  "V_exact_alt": 0.5294445839482278
+}

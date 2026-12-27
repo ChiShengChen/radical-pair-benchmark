@@ -1,0 +1,127 @@
+{
+  "backend": "ibm_fez",
+  "job_id": "dbevuavpc3tc739mgphg",
+  "shots": 2000,
+  "meta": [
+    {
+      "qubit": 23,
+      "N": 0,
+      "basis": "Z"
+    },
+    {
+      "qubit": 23,
+      "N": 0,
+      "basis": "X"
+    },
+    {
+      "qubit": 23,
+      "N": 4,
+      "basis": "Z"
+    },
+    {
+      "qubit": 23,
+      "N": 4,
+      "basis": "X"
+    },
+    {
+      "qubit": 23,
+      "N": 16,
+      "basis": "Z"
+    },
+    {
+      "qubit": 23,
+      "N": 16,
+      "basis": "X"
+    },
+    {
+      "qubit": 23,
+      "N": 64,
+      "basis": "Z"
+    },
+    {
+      "qubit": 23,
+      "N": 64,
+      "basis": "X"
+    },
+    {
+      "qubit": 23,
+      "N": 256,
+      "basis": "Z"
+    },
+    {
+      "qubit": 23,
+      "N": 256,
+      "basis": "X"
+    },
+    {
+      "qubit": 23,
+      "N": 1024,
+      "basis": "Z"
+    },
+    {
+      "qubit": 23,
+      "N": 1024,
+      "basis": "X"
+    },
+    {
+      "qubit": 22,
+      "N": 0,
+      "basis": "Z"
+    },
+    {
+      "qubit": 22,
+      "N": 0,
+      "basis": "X"
+    },
+    {
+      "qubit": 22,
+      "N": 4,
+      "basis": "Z"
+    },
+    {
+      "qubit": 22,
+      "N": 4,
+      "basis": "X"
+    },
+    {
+      "qubit": 22,
+      "N": 16,
+      "basis": "Z"
+    },
+    {
+      "qubit": 22,
+      "N": 16,
+      "basis": "X"
+    },
+    {
+      "qubit": 22,
+      "N": 64,
+      "basis": "Z"
+    },
+    {
+      "qubit": 22,
+      "N": 64,
+      "basis": "X"
+    },
+    {
+      "qubit": 22,
+      "N": 256,
+      "basis": "Z"
+    },
+    {
+      "qubit": 22,
+      "N": 256,
+      "basis": "X"
+    },
+    {
+      "qubit": 22,
+      "N": 1024,
+      "basis": "Z"
+    },
+    {
+      "qubit": 22,
+      "N": 1024,
+      "basis": "X"
+    }
+  ]
+}

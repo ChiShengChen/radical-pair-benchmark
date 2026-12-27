@@ -1,0 +1,16 @@
+# Same topology at a geomagnetic field (50 uT) and a 1 us lifetime, for comparison. Circuits for this regime
+# are about 50 times deeper than for minimal_4q.yaml. Not literature values.
+name: geomagnetic_4q
+description: Same topology as minimal_4q with a geomagnetic field and 1/us recombination.
+field:
+  B_mT: 0.05
+  theta: {start_deg: 0.0, stop_deg: 180.0, n: 19}
+electrons:
+  - {name: S1, g_shift: 0.0}
+  - {name: S2, g_shift: 0.0}
+nuclei:
+  - {name: N_a, electron: 0, spin: 0.5, A_mT: [-0.1, -0.1, 1.0], source: "model choice: axial tensor"}
+  - {name: N_b, electron: 0, spin: 0.5, A_mT: [0.3, 0.3, 0.3], source: "model choice: isotropic"}
+exchange_J_mT: 0.0
+dipolar_D_mT: 0.0
+recombination: {k_S_per_us: 1.0, k_T_per_us: 1.0}
