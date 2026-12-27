@@ -103,6 +103,8 @@ rpbench/mitigation/   ZNE, PEC, noise models  results/         stored results of
 
 Code: BSD-3-Clause (`LICENSE`). Data and results: CC BY 4.0 (`data/README.md`). To cite, see `CITATION.cff`.
 
+The bird and brain drawing (`rpbench/figures/assets/robin_brain.png`) was made with OpenAI's image generator.
+
 Claude (Anthropic) was used as a coding agent for most of the code and analysis. The author is responsible for the
 content. We acknowledge the use of IBM Quantum services for this work. The views expressed are those of the author
 and do not reflect the official policy or position of IBM or the IBM Quantum team.

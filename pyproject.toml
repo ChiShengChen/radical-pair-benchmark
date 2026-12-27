@@ -23,6 +23,7 @@ include = ["rpbench*"]
 
 [tool.setuptools.package-data]
 "rpbench.hamiltonians" = ["*.yaml"]
+"rpbench.figures" = ["assets/*.png"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

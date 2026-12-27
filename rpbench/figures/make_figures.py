@@ -14,6 +14,7 @@ import numpy as np
 from matplotlib.patches import Circle, FancyArrowPatch
 
 from rpbench.figures import style
+from rpbench.figures.overview import overview
 from rpbench.results import REPO_ROOT, RESULTS_ROOT
 from rpbench.io_hdf5 import load_results
 from rpbench.params import default_params
@@ -437,7 +438,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--only", nargs="*", default=None)
     a = ap.parse_args(argv)
     style.setup()
-    makers = {"fig1": fig1, "fig2": fig2, "fig3": fig3, "fig4": fig4, "fig4b": fig4_hardware, "fig4c": fig4_hardware_all, "fig5": fig5, "fig6": fig6_calibration, "fig7": fig7_rb, "table1": table1}
+    makers = {"fig0": overview, "fig1": fig1, "fig2": fig2, "fig3": fig3, "fig4": fig4, "fig4b": fig4_hardware, "fig4c": fig4_hardware_all, "fig5": fig5, "fig6": fig6_calibration, "fig7": fig7_rb, "table1": table1}
     for name, fn in makers.items():
         if a.only and name not in a.only:
             continue
