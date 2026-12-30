@@ -1,5 +1,8 @@
 # Radical-pair benchmark
 
+**Preprint** · Chi-Sheng Chen (2026). *Radical-pair spin dynamics as an exactly verifiable hardware benchmark
+for open-system quantum simulation*. [arXiv:2612.43852](https://arxiv.org/abs/2612.43852) [quant-ph].
+
 A small open-system quantum simulation problem with an exact answer, used to ask whether a quantum computer gets
 the *physics* right.
 
@@ -43,7 +46,10 @@ pip install -e ".[dev]"
 
 Install with `-e`: the code reads `data/` and writes `results/` next to the package.
 
-## Check the published numbers
+## Check the preprint results
+
+The 16 hardware runs described in [v1, Section 10](https://arxiv.org/pdf/2612.43852v1#page=16) are available in
+software version 1.0.0 at [commit `0d4fd03`](https://github.com/ChiShengChen/radical-pair-benchmark/tree/0d4fd035e6619f4e894a2a0b12f70173d062e60f).
 
 No quantum computer or account is needed. Each command takes from seconds to about a minute.
 
@@ -101,7 +107,10 @@ rpbench/mitigation/   ZNE, PEC, noise models  results/         stored results of
 
 ## Licence and citation
 
-Code: BSD-3-Clause (`LICENSE`). Data and results: CC BY 4.0 (`data/README.md`). To cite, see `CITATION.cff`.
+Code: BSD-3-Clause (`LICENSE`). Data and results: CC BY 4.0 (`data/README.md`).
+
+If you use the benchmark or its data, please cite the preprint using [BibTeX](CITATION.bib)
+or [CITATION.cff](CITATION.cff).
 
 The bird and brain drawing (`rpbench/figures/assets/robin_brain.png`) was made with OpenAI's image generator.
 

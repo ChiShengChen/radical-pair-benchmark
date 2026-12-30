@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this benchmark or its data, please cite it as below."
+message: "If you use this benchmark or its data, please cite the arXiv preprint below."
 title: "Radical-pair spin dynamics as an exactly verifiable hardware benchmark for open-system quantum simulation"
 type: software
 version: 1.0.0
@@ -7,3 +7,14 @@ authors:
   - family-names: Chen
     given-names: Chi-Sheng
 license: BSD-3-Clause
+repository-code: "https://github.com/ChiShengChen/radical-pair-benchmark"
+preferred-citation:
+  type: unpublished
+  status: preprint
+  authors:
+    - family-names: Chen
+      given-names: Chi-Sheng
+  title: "Radical-pair spin dynamics as an exactly verifiable hardware benchmark for open-system quantum simulation"
+  year: 2026
+  notes: "arXiv:2612.43852 [quant-ph]"
+  url: "https://arxiv.org/abs/2612.43852"
